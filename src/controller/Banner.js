@@ -1,6 +1,7 @@
 import BannerImage from "../Models/BannerDetails.js";
 import uploadImageCloudinary from "../Utils/Cloudinary.js";
 
+
 // CREATE banner
 export const createBanner = async (req, res) => {
   try {
